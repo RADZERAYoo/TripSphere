@@ -95,26 +95,29 @@ TripSphere features a futuristic interface built around:
 
 ## Screenshots
 
+## Screenshots
+
 ### 1. Landing Page
-![TripSphere Landing Page](screenshots/home.png)
+![TripSphere Landing Page](home.png)
 
 ### 2. User Dashboard
-![TripSphere Dashboard](screenshots/dashboard.png)
+![TripSphere Dashboard](dashboard.png)
 
 ### 3. Explore Destinations
-![Explore Destinations](screenshots/explore.png)
+![Explore Destinations](explore.png)
 
 ### 4. Interactive Travel Map
-![Travel Map](screenshots/travel-map.png)
+![Travel Map](travel-map.png)
 
 ### 5. Trip Planner
-![Trip Planner](screenshots/trip-planner.png)
+![Trip Planner](trip-planner.png)
 
 ### 6. Budget Tracker
-![Budget Tracker](screenshots/budget.png)
+![Budget Tracker](budget.png)
 
-### 7. LOGIN 
-![Budget Tracker](screenshots/login.png)
+### 7. Login
+![Budget Tracker](login.png)
+
 
 Planned screenshots:
 
