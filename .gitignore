@@ -1,0 +1,19 @@
+# Private configuration
+/config/database.php
+/config/mail.php
+.env
+
+# Dependencies
+/vendor/
+
+# Windows files
+desktop.ini
+Thumbs.db
+
+# Testing files
+test_auth.php
+test_db.php
+
+# Personal uploads
+/journal/uploads/*
+!/journal/uploads/.gitkeep

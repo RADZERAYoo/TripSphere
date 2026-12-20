@@ -1,0 +1,498 @@
+
+.auth-body {
+    min-height: 100vh;
+    background: #080d1b;
+}
+
+.auth-container {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.auth-left {
+    position: relative;
+    padding: 45px 9%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 80% 20%, rgba(137,91,255,0.25), transparent 40%),
+        radial-gradient(circle at 15% 80%, rgba(32,217,255,0.13), transparent 40%),
+        #0d1629;
+    border-right: 1px solid rgba(255,255,255,0.08);
+}
+
+.auth-intro {
+    max-width: 490px;
+    position: relative;
+    z-index: 2;
+}
+
+.auth-intro h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(43px, 5vw, 65px);
+    line-height: 1.1;
+    letter-spacing: -3px;
+}
+
+.auth-intro h1 span {
+    color: #20d9ff;
+}
+
+.auth-intro > p {
+    color: #9ba8bf;
+    line-height: 1.9;
+    font-size: 14px;
+    margin-top: 22px;
+}
+
+.auth-benefits {
+    margin-top: 40px;
+    display: grid;
+    gap: 20px;
+    color: #dce7f7;
+    font-size: 13px;
+}
+
+.auth-benefits div {
+    padding: 13px 15px;
+    background: rgba(255,255,255,0.035);
+    border: 1px solid rgba(255,255,255,0.07);
+    border-radius: 9px;
+}
+
+.auth-footer-text {
+    color: #718099;
+    font-size: 11px;
+}
+
+.auth-right {
+    padding: 45px 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.auth-form-wrapper {
+    width: 100%;
+    max-width: 430px;
+}
+
+.mobile-logo {
+    display: none;
+    margin-bottom: 40px;
+}
+
+.form-heading {
+    margin-bottom: 30px;
+}
+
+.form-heading h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 34px;
+    letter-spacing: -1px;
+}
+
+.form-heading p {
+    color: #9ba8bf;
+    font-size: 13px;
+    margin-top: 9px;
+}
+
+.form-group {
+    margin-bottom: 19px;
+}
+
+.form-group label {
+    display: block;
+    color: #dce7f7;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 15px 16px;
+    color: #f5f7ff;
+    background: #111a2e;
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 9px;
+    outline: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.form-group input:focus {
+    border-color: #20d9ff;
+    box-shadow: 0 0 18px rgba(32,217,255,0.1);
+}
+
+.form-group input::placeholder {
+    color: #718099;
+}
+
+.auth-submit {
+    width: 100%;
+    padding: 16px;
+    margin-top: 10px;
+    background: linear-gradient(110deg, #20d9ff, #42f5c5);
+    border: none;
+    border-radius: 9px;
+    color: #06101c;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.auth-submit:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 25px rgba(32,217,255,0.25);
+}
+
+.auth-submit span {
+    margin-left: 8px;
+}
+
+.auth-switch {
+    margin-top: 27px;
+    text-align: center;
+    color: #9ba8bf;
+    font-size: 12px;
+}
+
+.auth-switch a {
+    color: #20d9ff;
+    font-weight: 700;
+    margin-left: 5px;
+}
+
+.auth-alert {
+    background: rgba(255,80,100,0.1);
+    border: 1px solid rgba(255,80,100,0.3);
+    color: #ff9aa8;
+    padding: 13px 15px;
+    border-radius: 9px;
+    font-size: 12px;
+    margin-bottom: 22px;
+}
+
+@media (max-width: 850px) {
+    .auth-container {
+        grid-template-columns: 1fr;
+    }
+
+    .auth-left {
+        display: none;
+    }
+
+    .auth-right {
+        padding: 45px 7%;
+    }
+
+    .mobile-logo {
+        display: block;
+    }
+}
+
+.forgot-password {
+    text-align: right;
+    margin-top: -10px;
+    margin-bottom: 20px;
+}
+
+.forgot-password a {
+    color: #20d9ff;
+    font-size: 13px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.forgot-password a:hover {
+    color: #895bff;
+    text-shadow: 0 0 10px rgba(137, 91, 255, 0.6);
+}
+
+
+/* =========================================
+   TRIPSPHERE PASSWORD PAGES
+========================================= */
+
+.password-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 15% 20%, rgba(32, 217, 255, 0.13), transparent 35%),
+        radial-gradient(circle at 85% 80%, rgba(137, 91, 255, 0.17), transparent 35%),
+        #080D1B;
+}
+
+/* Background glow */
+.password-page::before,
+.password-page::after {
+    content: "";
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    filter: blur(100px);
+    opacity: 0.25;
+    pointer-events: none;
+}
+
+.password-page::before {
+    background: #20D9FF;
+    top: -120px;
+    left: -100px;
+}
+
+.password-page::after {
+    background: #895BFF;
+    bottom: -120px;
+    right: -100px;
+}
+
+.password-card {
+    width: 100%;
+    max-width: 460px;
+    padding: 45px 38px;
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+
+    background: rgba(77, 123, 221, 0.82);
+    border: 1px solid rgba(27, 201, 236, 0.2);
+    border-radius: 24px;
+
+    backdrop-filter: blur(22px);
+    -webkit-backdrop-filter: blur(22px);
+
+    box-shadow:
+        0 25px 80px rgba(0, 0, 0, 0.45),
+        0 0 35px rgba(32, 217, 255, 0.07);
+
+    animation: passwordCardEnter 0.7s ease both;
+}
+
+@keyframes passwordCardEnter {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.password-card .auth-header {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.password-card .auth-tag {
+    display: inline-block;
+    color: #20D9FF;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 16px;
+}
+
+.password-card .auth-header h1 {
+    color: #F5F7FF;
+    font-size: 30px;
+    font-weight: 800;
+    line-height: 1.25;
+    margin-bottom: 12px;
+}
+
+.password-card .auth-header p {
+    color: #9BA9C5;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.password-card .form-group {
+    margin-bottom: 22px;
+}
+
+.password-card .form-group label {
+    display: block;
+    color: #DCE6F8;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.password-card .form-group input {
+    width: 100%;
+    padding: 15px 16px;
+    color: #FFFFFF;
+    font-size: 14px;
+
+    background: rgba(35, 87, 230, 0.8);
+    border: 1px solid rgba(71, 122, 224, 0.2);
+    border-radius: 12px;
+    outline: none;
+
+    transition: 0.3s ease;
+}
+
+.password-card .form-group input::placeholder {
+    color: #65738E;
+}
+
+.password-card .form-group input:focus {
+    border-color: #20D9FF;
+    box-shadow: 0 0 18px rgba(32, 217, 255, 0.15);
+}
+
+.password-card .auth-btn {
+    width: 100%;
+    display: block;
+    padding: 16px;
+    margin-top: 12px;
+
+    color: #080D1B;
+    text-align: center;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 800;
+
+    background: linear-gradient(100deg, #20D9FF, #42F5C5);
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.password-card .auth-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(32, 217, 255, 0.25);
+}
+
+.password-card .auth-message {
+    padding: 13px 15px;
+    margin-bottom: 22px;
+    color: #FFB5C0;
+    font-size: 13px;
+    line-height: 1.6;
+    background: rgba(255, 75, 105, 0.09);
+    border: 1px solid rgba(255, 75, 105, 0.2);
+    border-radius: 10px;
+}
+
+.password-card .auth-footer {
+    margin-top: 27px;
+    text-align: center;
+}
+
+.password-card .auth-footer a {
+    color: #20D9FF;
+    font-size: 13px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.password-card .auth-footer a:hover {
+    color: #895BFF;
+}
+
+@media (max-width: 480px) {
+    .password-card {
+        padding: 35px 23px;
+        border-radius: 19px;
+    }
+
+    .password-card .auth-header h1 {
+        font-size: 25px;
+    }
+}
+
+/* PASSWORD PAGE BRANDING */
+
+.auth-brand {
+    position: relative;
+    z-index: 2;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #f5f7ff;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 23px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.auth-brand > span:last-child span,
+.mobile-logo span {
+    color: #20d9ff;
+}
+
+.brand-icon {
+    color: #20d9ff;
+    font-size: 30px;
+    text-shadow: 0 0 20px rgba(32,217,255,0.7);
+}
+
+.auth-tag {
+    display: inline-block;
+    color: #20d9ff;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 16px;
+}
+
+.mobile-logo {
+    color: #f5f7ff;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.form-heading h2 {
+    color: #f5f7ff;
+}
+
+.auth-switch a {
+    text-decoration: none;
+}
+
+.auth-switch a:hover {
+    color: #895bff;
+}
+
+/* Reset Password Heading - Cyan Blue */
+
+.form-heading .auth-tag {
+    color: #20d9ff;
+    text-shadow: 0 0 12px rgba(32, 217, 255, 0.45);
+}
+
+.form-heading h2 {
+    color: #20d9ff;
+    text-shadow: 0 0 18px rgba(32, 217, 255, 0.25);
+}
+
+/* FORCE CYAN BLUE RESET PASSWORD HEADINGS */
+
+.auth-right .form-heading .auth-tag {
+    color: #20d9ff !important;
+    text-shadow: 0 0 12px rgba(32, 217, 255, 0.6) !important;
+}
+
+.auth-right .form-heading h2 {
+    color: #20d9ff !important;
+    text-shadow: 0 0 18px rgba(32, 217, 255, 0.4) !important;
+}
